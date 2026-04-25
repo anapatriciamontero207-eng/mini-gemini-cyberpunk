@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Gemini AI | Cyberpunk Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+</head>
+<body>
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h3><i class="fas fa-history"></i> MEMORIA</h3>
+        </div>
+        <div id="chatHistory" class="history-list"></div>
+    </div>
+
+    <main class="main-content">
+        <header class="cyber-header">
+            <div class="header-left">
+                <button id="toggleSidebar" class="btn-icon"><i class="fas fa-bars"></i></button>
+                <h1>GEMINI <span class="neon-text">V15.5</span></h1>
+            </div>
+            <div class="header-right">
+                <span id="modelStatus" class="status-badge">Model: Gemini 1.5 Flash</span>
+                <button id="voiceToggle" class="btn-icon voice-off"><i class="fas fa-volume-xmark"></i></button>
+            </div>
+        </header>
+
+        <div id="chatBox" class="chat-container">
+            <div class="welcome-msg">
+                <h2 class="neon-yellow">SISTEMA ONLINE</h2>
+                <p>Listo para análisis técnico, generación de imágenes y procesamiento de datos.</p>
+            </div>
+        </div>
+
+        <div class="input-area">
+            <div class="toolbar">
+                <label for="fileInput" class="btn-tool"><i class="fas fa-paperclip"></i></label>
+                <input type="file" id="fileInput" multiple hidden>
+                <button id="newChatBtn" class="btn-tool"><i class="fas fa-plus"></i></button>
+            </div>
+            <div class="input-wrapper">
+    <textarea id="userInput" placeholder="Escribe un comando..."></textarea>
+    <button id="sendBtn"><i class="fas fa-paper-plane"></i></button> 
+</div>        </div>
+    </main>
+
+    <div id="modalPro" class="modal">
+        <div class="modal-content">
+            <h2 class="neon-orange">LIMITACIÓN DETECTADA</h2>
+            <p>La cuota gratuita ha expirado o el modelo requiere acceso Pro. Inyecta una nueva API Key:</p>
+            <input type="text" id="newApiKey" placeholder="AIzaSy...">
+            <button id="saveKeyBtn" class="cyber-button">ACTUALIZAR NÚCLEO</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/9.1.2/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
